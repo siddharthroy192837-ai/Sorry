@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sorry Madam Jii ❤️</title>
+<title>Sorry Baby Doll ❤️</title>
 
 <style>
 * {
@@ -13,217 +13,110 @@
 }
 
 body {
-    font-family: 'Comic Sans MS', cursive;
-    background: linear-gradient(135deg, #ffd6e7, #ffe6f0, #ffc2d8);
     min-height: 100vh;
-    overflow-x: hidden;
-    text-align: center;
-    color: #d63384;
-}
-
-.page {
-    min-height: 100vh;
-    display: none;
+    display: flex;
     justify-content: center;
     align-items: center;
-    flex-direction: column;
-    padding: 25px;
-    animation: appear 1s ease;
-}
-
-.page.active {
-    display: flex;
-}
-
-@keyframes appear {
-    from {opacity: 0; transform: translateY(25px);}
-    to {opacity: 1; transform: translateY(0);}
+    background: linear-gradient(135deg, #ffb6c1, #ff69b4, #ff1493);
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
 }
 
 .card {
-    background: rgba(255,255,255,0.8);
-    padding: 30px 22px;
-    border-radius: 30px;
-    max-width: 430px;
-    width: 100%;
-    box-shadow: 0 10px 35px #e88bab66;
-    border: 2px solid white;
-}
-
-.teddy {
-    font-size: 85px;
-    animation: bounce 2s infinite;
-}
-
-@keyframes bounce {
-    0%,100% {transform: translateY(0);}
-    50% {transform: translateY(-15px);}
-}
-
-h1 {
-    font-size: 30px;
-    margin: 15px 0;
-}
-
-p {
-    font-size: 17px;
-    line-height: 1.8;
-    margin: 15px 0;
-    color: #a83268;
-}
-
-button {
-    border: none;
-    background: #ff5c9a;
-    color: white;
-    padding: 14px 28px;
-    border-radius: 30px;
-    font-size: 17px;
-    cursor: pointer;
-    margin: 12px;
-    box-shadow: 0 5px 15px #ff8bb5;
-    transition: 0.3s;
-}
-
-button:hover {
-    transform: scale(1.1);
-    background: #ed367d;
+    background: white;
+    width: 90%;
+    max-width: 380px;
+    padding: 35px 22px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+    z-index: 2;
 }
 
 .heart {
-    position: fixed;
+    font-size: 65px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+h1 {
+    color: #ff1493;
+    margin: 15px 0;
+    font-size: 28px;
+}
+
+p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+button {
+    background: #ff1493;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 5px 15px #ffb6c1;
+}
+
+button:hover {
+    background: #e60073;
+}
+
+#message {
+    display: none;
+    color: #ff1493;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.floating {
+    position: absolute;
     bottom: -30px;
-    font-size: 22px;
-    animation: fly 6s linear infinite;
-    pointer-events: none;
+    animation: float 6s linear infinite;
+    font-size: 25px;
 }
 
-@keyframes fly {
-    0% {transform: translateY(0) rotate(0deg); opacity: 1;}
-    100% {transform: translateY(-110vh) rotate(360deg); opacity: 0;}
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
 }
-
-.small {
-    font-size: 14px;
-    color: #c04b7d;
-}
-
 </style>
 </head>
 
 <body>
 
-<!-- PAGE 1 -->
-
-<section class="page active" id="page1">
 <div class="card">
 
-<div class="teddy">🧸</div>
+    <div class="heart">❤️</div>
 
-<h1>Sorry Madam Jii 🥺❤️</h1>
+    <h1>Sorry Baby Doll Madam Jii 🥺</h1>
 
-<p>
-Madam Jii, please gussa mat hona na... 🥺
-</p>
+    <p>
+        Meri Pyari Baby Doll ❤️<br>
+        Mujhse Galti Ho Gayi Ho To<br>
+        Please Mujhe Maaf Kar Do Na! 🥺
+    </p>
 
-<p>
-Maine aapka call 2 baar receive nahi kiya
-aur 3 baar cut bhi kar diya...
-</p>
+    <p>
+        Aapki Smile Mere Liye Bahut Special Hai. 😘
+        Aapko Udaas Dekhna Bilkul Achha Nahi Lagta.
+    </p>
 
-<p>
-Mujhe pata hai mujhe aisa nahi karna chahiye tha.
-Please mujhe maaf kar dijiye. 💗
-</p>
-
-<h2>🥹💐</h2>
-
-<p>Ek chhoti si sorry accept kar lengi?</p>
-
-<button onclick="nextPage()">
-Open My Heart 💌
-</button>
-
-<div class="small">Made with lots of sorry & love ❤️</div>
-
-</div>
-</section>
-
-
-<!-- PAGE 2 -->
-
-<section class="page" id="page2">
-<div class="card">
-
-<div class="teddy">🥺🧸💗</div>
-
-<h1>My Sweet Madam Jii 🌷</h1>
-
-<p>
-Sach mein sorry Madam Jii...
-</p>
-
-<p>
-Aapka call mere liye important hai.
-Mujhe aapko ignore nahi karna chahiye tha.
-Agar meri wajah se aapko bura laga
-ya aap naraz ho gayi hain,
-toh dil se maafi chahta hoon. ❤️
-</p>
-
-<p>
-Promise, aage se aisa nahi hoga.
-Aap bas apni cute si smile wapas kar dijiye. 🥹
-</p>
-
-<h2>🥰 I AM REALLY SORRY ❤️</h2>
-
-<p>
-Please ek baar maaf kar dijiye na...
-</p>
-
-<button onclick="forgive()">
-Okay, Maaf Kiya ❤️
-</button>
-
-<p id="result"></p>
-
-<div class="small">Aapki smile bahut precious hai! 🌸</div>
-
-</div>
-</section>
-
-
-<script>
-
-function nextPage() {
-    document.getElementById("page1").classList.remove("active");
-    document.getElementById("page2").classList.add("active");
-}
-
-function forgive() {
-    document.getElementById("result").innerHTML =
-    "Yayyyy!! 🥹❤️ Thank You Madam Jiii! 🌷💖";
-    
-    for(let i=0; i<25; i++) {
-        createHeart();
-    }
-}
-
-function createHeart() {
-    const heart = document.createElement("div");
-    heart.className = "heart";
-    heart.innerHTML = ["❤️","💗","💕","🌸","💖"][Math.floor(Math.random()*5)];
-    heart.style.left = Math.random()*100 + "vw";
-    heart.style.animationDuration = (3+Math.random()*4)+"s";
-    document.body.appendChild(heart);
-
-    setTimeout(() => heart.remove(), 7000);
-}
-
-setInterval(createHeart, 500);
-
-</script>
-
-</body>
-</html>
+    <h2 style="color:#ff
